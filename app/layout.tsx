@@ -30,10 +30,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.berichhotel.com"),
   title: {
     default: "โรงแรมตาก Berich Hotel — ที่พักใจกลางเมืองตาก รวมอาหารเช้า",
-    template: "%s | Berich Hotel โรงแรมตาก",
+    template: "%s | Berich Hotel",
   },
   description:
-    "Berich Hotel โรงแรมตากสไตล์ Minimal Luxury ใจกลางเมืองตาก ใกล้ศาลพระเจ้าตากสิน 800 ม. ห้องพัก 32 ตร.ม. รวมอาหารเช้า มีที่จอดรถ ราคาเริ่ม 690 บาท/คืน จองตรงราคาดีที่สุด",
+    "Berich Hotel โรงแรมตากสไตล์ Minimal Luxury ใจกลางเมืองตาก ใกล้ศาลพระเจ้าตากสิน 800 ม. ห้อง 32 ตร.ม. รวมอาหารเช้า มีที่จอดรถ เริ่ม 690 บาท/คืน จองตรงราคาดี",
   keywords: [
     "Berich Hotel",
     "โรงแรมตาก",
